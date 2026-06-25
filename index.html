@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONCIERGE HEALTH — データ駆動型パーソナライズ予防医療プログラム</title>
+  <meta name="description" content="AI問診×統合カルテ×専属コンシェルジュで、未病・美容・QOLを継続的に最適化する、メンバーシップ型予防医療プログラム。まずは30分の無料カウンセリングから。">
+  <meta name="keywords" content="予防医療, パーソナライズ医療, コンシェルジュ, AI問診, 自由診療, 未病対策, QOL, 美容医療">
+  <meta property="og:title" content="CONCIERGE HEALTH — あなたのための、医療を。">
+  <meta property="og:description" content="AI問診×統合カルテ×専属コンシェルジュで、未病・美容・QOLを継続的に最適化する、メンバーシップ型予防医療。">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-mark">CH</span>
+        <span class="nav__logo-text">CONCIERGE<br>HEALTH</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#solution">プログラム概要</a></li>
+        <li><a href="#how-it-works">体験フロー</a></li>
+        <li><a href="#pricing">メンバーシップ</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#final-cta" class="nav__cta-link">無料カウンセリング</a></li>
+      </ul>
+      <button class="nav__hamburger" id="navHamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== 1. HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero__inner container">
+      <div class="hero__content fade-in">
+        <p class="hero__eyebrow">Membership-Based Preventive Medicine</p>
+        <h1 class="hero__title">あなたのための、<br>医療を。</h1>
+        <p class="hero__subtitle">AI問診×統合カルテ×専属コンシェルジュで、<br class="sp-hide">未病・美容・QOLを継続的に最適化する、<br class="sp-hide">メンバーシップ型予防医療。</p>
+        <div class="hero__chips">
+          <span class="chip">待ち時間ゼロ</span>
+          <span class="chip">専属コンシェルジュ</span>
+          <span class="chip">データ駆動の予防医療</span>
+          <span class="chip">内科×皮膚科の専門性</span>
+        </div>
+        <div class="hero__actions">
+          <a href="#final-cta" class="btn btn--primary" id="heroCta">無料カウンセリングを予約する</a>
+          <a href="#how-it-works" class="btn btn--ghost" id="heroSubCta">プログラム資料をダウンロード</a>
+        </div>
+      </div>
+      <div class="hero__visual fade-in fade-in--delay">
+        <div class="hero__image-wrapper">
+          <div class="hero__image" id="heroImage" style="background-image: url('hero-image.png');">
+            <div class="hero__image-overlay"></div>
+          </div>
+          <div class="hero__image-accent"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== 2. PROBLEM ========== -->
+  <section id="problem" class="problem">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Problem</p>
+        <h2 class="section-title">こんな違和感、<br class="sp-only">ありませんか？</h2>
+      </div>
+      <div class="problem__grid fade-in">
+        <div class="problem__card">
+          <div class="problem__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="20"/>
+              <path d="M24 14v10l7 7"/>
+            </svg>
+          </div>
+          <h3 class="problem__card-title">待ち時間が読めず、<br>半日つぶれる</h3>
+          <p class="problem__card-text">受付順の診察、見通しの立たない待ち時間。忙しい日々の中で、医療のために半日を費やすストレス。</p>
+        </div>
+        <div class="problem__card">
+          <div class="problem__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="8" width="16" height="20" rx="2"/>
+              <rect x="26" y="20" width="16" height="20" rx="2"/>
+              <path d="M22 18h4M22 24h4" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+          <h3 class="problem__card-title">院ごとに問診と<br>説明をやり直す</h3>
+          <p class="problem__card-text">医院が変わるたびに同じ問診票を記入し、既往歴を説明し直す。データが共有されない分断された医療体験。</p>
+        </div>
+        <div class="problem__card">
+          <div class="problem__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 36V20l12-8 12 8v16"/>
+              <path d="M20 36v-8h8v8"/>
+              <circle cx="38" cy="10" r="6" fill="none"/>
+              <path d="M38 7v6M38 15v1"/>
+            </svg>
+          </div>
+          <h3 class="problem__card-title">症状が出てから<br>対処、では遅い</h3>
+          <p class="problem__card-text">発症後に駆け込む「対処療法」ではなく、未病の段階から継続的にパーソナライズされた予防を。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 3. SOLUTION ========== -->
+  <section id="solution" class="solution">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Solution</p>
+        <h2 class="section-title">"あなた専用の医療チーム"を、<br class="sp-only">メンバーシップで。</h2>
+      </div>
+      <div class="solution__grid fade-in">
+        <div class="solution__card">
+          <div class="solution__number">01</div>
+          <div class="solution__card-icon">
+            <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="28" cy="28" r="22"/>
+              <path d="M18 28c0-6 4-10 10-10s10 4 10 10-4 10-10 10"/>
+              <circle cx="28" cy="28" r="4"/>
+              <path d="M28 12v-4M28 48v-4M12 28H8M48 28h-4"/>
+            </svg>
+          </div>
+          <h3 class="solution__card-title">データ駆動の<br>超パーソナライズ予防医療</h3>
+          <p class="solution__card-text">AI問診×カルテ×外部解析（ゲノム・高度血液・バイオマーカー）を統合し、半年ごとに「自分専用プラン」を更新。あなたの身体データに基づいた、真にパーソナルな予防医療を実現します。</p>
+          <a href="#evidence" class="solution__card-link">エビデンスを見る →</a>
+        </div>
+        <div class="solution__card solution__card--featured">
+          <div class="solution__number">02</div>
+          <div class="solution__card-icon">
+            <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M28 8l4 8h8l-6 6 2 8-8-4-8 4 2-8-6-6h8z"/>
+              <circle cx="28" cy="38" r="10"/>
+              <path d="M24 38h8M28 34v8"/>
+            </svg>
+          </div>
+          <h3 class="solution__card-title">待ち時間ゼロの<br>VIP動線</h3>
+          <p class="solution__card-text">来院前にAI問診・予約・決済を完了。専用ゾーンと専属コンシェルジュで、現場での待ち時間を極小化。あなたの時間を最大限に尊重する体験設計です。</p>
+          <a href="#evidence" class="solution__card-link">エビデンスを見る →</a>
+          <p class="solution__card-note">※「待ち時間ゼロ」は体験設計上の努力目標です</p>
+        </div>
+        <div class="solution__card">
+          <div class="solution__number">03</div>
+          <div class="solution__card-icon">
+            <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M14 42V22a14 14 0 0128 0v20"/>
+              <rect x="10" y="42" width="36" height="6" rx="3"/>
+              <circle cx="28" cy="28" r="6"/>
+              <path d="M28 22v12"/>
+            </svg>
+          </div>
+          <h3 class="solution__card-title">内科・皮膚科の専門性に<br>立脚した美容・未病ケア</h3>
+          <p class="solution__card-text">既存の強み（内科・皮膚科）の延長上で、安全に美容医療・予防医療を提供。根拠に基づいた、信頼できるアプローチです。</p>
+          <a href="#evidence" class="solution__card-link">エビデンスを見る →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4. HOW IT WORKS ========== -->
+  <section id="how-it-works" class="how-it-works">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">How It Works</p>
+        <h2 class="section-title">入会から、<br class="sp-only">半年ごとの最適化まで。</h2>
+      </div>
+      <div class="steps fade-in">
+        <div class="steps__line"></div>
+        <div class="step">
+          <div class="step__marker">
+            <span class="step__number">1</span>
+          </div>
+          <div class="step__content">
+            <h3 class="step__title">無料カウンセリング</h3>
+            <p class="step__text">オンラインで30分。生活習慣・健康課題・お悩みを丁寧にヒアリング。あなたに最適なプランをご提案します。</p>
+            <span class="step__tag">オンライン対応</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__marker">
+            <span class="step__number">2</span>
+          </div>
+          <div class="step__content">
+            <h3 class="step__title">AI問診＋初回検査</h3>
+            <p class="step__text">来院前にAI問診を完了。来院当日は検査・診察に集中でき、効率的に必要なデータを取得します。</p>
+            <span class="step__tag">来院前に完了</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__marker">
+            <span class="step__number">3</span>
+          </div>
+          <div class="step__content">
+            <h3 class="step__title">個別プラン提示</h3>
+            <p class="step__text">内科・皮膚科の医師＋コンシェルジュが、3〜6ヶ月の予防医療プランを提示。あなただけのロードマップです。</p>
+            <span class="step__tag">医師＋コンシェルジュ</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__marker">
+            <span class="step__number">4</span>
+          </div>
+          <div class="step__content">
+            <h3 class="step__title">継続モニタリング</h3>
+            <p class="step__text">専用アプリ＋ウェアラブルで日常バイタルを継続観察。AIチャットで気軽に一次相談が可能です。</p>
+            <span class="step__tag">24時間モニタリング</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__marker">
+            <span class="step__number">5</span>
+          </div>
+          <div class="step__content">
+            <h3 class="step__title">四半期レビュー＆更新</h3>
+            <p class="step__text">データに基づきプランを更新。必要に応じ高度検査・美容皮膚科オプションを追加。継続的な最適化を実現します。</p>
+            <span class="step__tag">データ駆動で更新</span>
+          </div>
+        </div>
+      </div>
+      <div class="how-it-works__cta fade-in">
+        <a href="#final-cta" class="btn btn--secondary" id="howCta">このフローの詳細資料を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 5. PROGRAM ========== -->
+  <section id="program" class="program">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Program</p>
+        <h2 class="section-title">3つの柱で構成される、<br class="sp-only">統合プログラム。</h2>
+      </div>
+      <div class="program__grid fade-in">
+        <div class="program__card">
+          <div class="program__card-header">
+            <div class="program__card-icon-wrapper">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20 8v24M12 20h16"/>
+                <circle cx="20" cy="20" r="16"/>
+              </svg>
+            </div>
+            <h3 class="program__card-label">医療</h3>
+          </div>
+          <h4 class="program__card-title">Medical</h4>
+          <ul class="program__list">
+            <li>内科一般＋皮膚科診療</li>
+            <li>自由診療（予防・美容医療）</li>
+            <li>ゲノム解析連携</li>
+            <li>高度血液検査</li>
+            <li>バイオマーカー解析</li>
+            <li>外部専門検査機関との連携</li>
+          </ul>
+        </div>
+        <div class="program__card program__card--accent">
+          <div class="program__card-header">
+            <div class="program__card-icon-wrapper">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="8" y="6" width="24" height="28" rx="3"/>
+                <path d="M14 14h12M14 20h12M14 26h8"/>
+                <circle cx="32" cy="32" r="6" fill="none"/>
+                <path d="M30 32h4M32 30v4"/>
+              </svg>
+            </div>
+            <h3 class="program__card-label">データ</h3>
+          </div>
+          <h4 class="program__card-title">Data & AI</h4>
+          <ul class="program__list">
+            <li>AI問診システム</li>
+            <li>全系列医院統合カルテDB</li>
+            <li>専用アプリ</li>
+            <li>ウェアラブル連携</li>
+            <li>AIトリアージ</li>
+            <li>AIチャット一次相談</li>
+          </ul>
+        </div>
+        <div class="program__card">
+          <div class="program__card-header">
+            <div class="program__card-icon-wrapper">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="20" cy="14" r="6"/>
+                <path d="M10 34c0-6 4-10 10-10s10 4 10 10"/>
+                <circle cx="32" cy="18" r="4"/>
+                <path d="M28 34c0-4 2-6 4-8"/>
+              </svg>
+            </div>
+            <h3 class="program__card-label">人</h3>
+          </div>
+          <h4 class="program__card-title">Concierge</h4>
+          <ul class="program__list">
+            <li>専属メディカル・コンシェルジュ</li>
+            <li>医師との伴走型運用</li>
+            <li>予約・動線管理</li>
+            <li>セカンドオピニオン手配</li>
+            <li>検査結果の丁寧な説明</li>
+            <li>生活改善アドバイス</li>
+          </ul>
+        </div>
+      </div>
+      <div class="program__highlight fade-in">
+        <div class="program__highlight-inner">
+          <svg class="program__highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2l3 7h7l-5.5 4.5 2 7L12 16l-6.5 4.5 2-7L2 9h7z"/>
+          </svg>
+          <p class="program__highlight-text"><strong>"新規大量採用"ではなく、既存スタッフの再教育で運用。</strong><br>コスト効率と品質を両立した、持続可能な体制です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 6. PRICING ========== -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Membership</p>
+        <h2 class="section-title">3つのメンバーシップ。</h2>
+        <p class="section-subtitle">あなたのライフスタイルに合わせて、最適なプランをお選びください。</p>
+      </div>
+      <div class="pricing__grid fade-in">
+        <!-- Standard -->
+        <div class="pricing__card" id="pricingStandard">
+          <div class="pricing__card-header">
+            <p class="pricing__plan-name">Standard</p>
+            <h3 class="pricing__plan-title">スタンダード</h3>
+          </div>
+          <div class="pricing__price">
+            <span class="pricing__amount">100</span>
+            <span class="pricing__unit">万円<small>／年</small></span>
+          </div>
+          <p class="pricing__plan-desc">予防医療の基盤を整える、ファーストステップ。</p>
+          <ul class="pricing__features">
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              年2回の包括的ドック
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              四半期レビュー
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              専用アプリアクセス
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              AI問診＆トリアージ
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              統合カルテDB
+            </li>
+          </ul>
+          <a href="#final-cta" class="btn btn--outline pricing__cta" id="pricingCtaStandard">このプランで相談する</a>
+        </div>
+        <!-- Premium -->
+        <div class="pricing__card pricing__card--featured" id="pricingPremium">
+          <div class="pricing__badge">推奨</div>
+          <div class="pricing__card-header">
+            <p class="pricing__plan-name">Premium</p>
+            <h3 class="pricing__plan-title">プレミアム</h3>
+          </div>
+          <div class="pricing__price">
+            <span class="pricing__amount">200</span>
+            <span class="pricing__unit">万円<small>／年</small></span>
+          </div>
+          <p class="pricing__plan-desc">データとコンシェルジュで、QOLを最大化。</p>
+          <ul class="pricing__features">
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              スタンダードの全内容
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              ゲノム解析
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              コンシェルジュ 24h対応
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              高度血液検査・バイオマーカー
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              ウェアラブル連携＆分析
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              優先予約枠
+            </li>
+          </ul>
+          <a href="#final-cta" class="btn btn--primary pricing__cta" id="pricingCtaPremium">このプランで相談する</a>
+        </div>
+        <!-- Executive -->
+        <div class="pricing__card" id="pricingExecutive">
+          <div class="pricing__card-header">
+            <p class="pricing__plan-name">Executive</p>
+            <h3 class="pricing__plan-title">エグゼクティブ</h3>
+          </div>
+          <div class="pricing__price">
+            <span class="pricing__amount">300</span>
+            <span class="pricing__unit">万円<small>／年</small></span>
+          </div>
+          <p class="pricing__plan-desc">最上級のプライベート医療体験を。</p>
+          <ul class="pricing__features">
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              プレミアムの全内容
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              VIP個室（完全プライベート空間）
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              各種オプション優待価格
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              専属医師アサイン
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              家族メンバー追加可
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 111.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg>
+              セカンドオピニオン無制限
+            </li>
+          </ul>
+          <a href="#final-cta" class="btn btn--outline pricing__cta" id="pricingCtaExecutive">このプランで相談する</a>
+        </div>
+      </div>
+      <div class="pricing__option fade-in">
+        <p class="pricing__option-text">
+          <strong>オプション（従量課金）</strong>：高度検査・点滴療法・美容皮膚科施術など — 1回 5〜50万円<br>
+          <small>※ 自由診療の料金・治療内容・リスク・副作用の詳細は、個別カウンセリングにてご説明いたします。</small>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 7. EVIDENCE ========== -->
+  <section id="evidence" class="evidence">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Evidence</p>
+        <h2 class="section-title">信頼の基盤。</h2>
+      </div>
+      <div class="evidence__logos fade-in">
+        <p class="evidence__logos-label">紹介ネットワーク・パートナー</p>
+        <div class="evidence__logos-grid">
+          <div class="evidence__logo-item">
+            <div class="evidence__logo-placeholder">データサイエンス<br>企業</div>
+          </div>
+          <div class="evidence__logo-item">
+            <div class="evidence__logo-placeholder">外部検査<br>機関</div>
+          </div>
+          <div class="evidence__logo-item">
+            <div class="evidence__logo-placeholder">医療機器<br>メーカー</div>
+          </div>
+          <div class="evidence__logo-item">
+            <div class="evidence__logo-placeholder">紹介<br>ネットワーク</div>
+          </div>
+        </div>
+      </div>
+      <div class="evidence__structure fade-in">
+        <div class="evidence__diagram">
+          <div class="evidence__diagram-center">
+            <span>統合DB</span>
+          </div>
+          <div class="evidence__diagram-nodes">
+            <div class="evidence__diagram-node evidence__diagram-node--1">
+              <span>A院（内科）</span>
+            </div>
+            <div class="evidence__diagram-node evidence__diagram-node--2">
+              <span>B院（皮膚科）</span>
+            </div>
+            <div class="evidence__diagram-node evidence__diagram-node--3">
+              <span>C院（内科）</span>
+            </div>
+            <div class="evidence__diagram-node evidence__diagram-node--4">
+              <span>AI問診</span>
+            </div>
+          </div>
+          <svg class="evidence__diagram-lines" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.3">
+            <line x1="200" y1="150" x2="80" y2="60"/>
+            <line x1="200" y1="150" x2="320" y2="60"/>
+            <line x1="200" y1="150" x2="80" y2="240"/>
+            <line x1="200" y1="150" x2="320" y2="240"/>
+          </svg>
+        </div>
+      </div>
+      <div class="evidence__stats fade-in">
+        <div class="evidence__stat">
+          <span class="evidence__stat-number" data-count="20">0</span>
+          <span class="evidence__stat-unit">年+</span>
+          <span class="evidence__stat-label">開業実績</span>
+        </div>
+        <div class="evidence__stat">
+          <span class="evidence__stat-number" data-count="50000">0</span>
+          <span class="evidence__stat-unit">名+</span>
+          <span class="evidence__stat-label">延べ診療患者数</span>
+        </div>
+        <div class="evidence__stat">
+          <span class="evidence__stat-number" data-count="3">0</span>
+          <span class="evidence__stat-unit">院</span>
+          <span class="evidence__stat-label">クリニックグループ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 8. VOICE ========== -->
+  <section id="voice" class="voice">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Voice</p>
+        <h2 class="section-title">体験者の声。</h2>
+        <p class="section-subtitle">※ 想定モニターによる声です。正式ローンチ前にモニター体験を実施予定です。</p>
+      </div>
+      <div class="voice__grid fade-in">
+        <div class="voice__card">
+          <div class="voice__card-profile">
+            <div class="voice__avatar">
+              <span>T.S</span>
+            </div>
+            <div class="voice__meta">
+              <p class="voice__name">50代男性</p>
+              <p class="voice__role">経営者</p>
+            </div>
+          </div>
+          <blockquote class="voice__quote">
+            「経営者にとって時間は最大の資産です。半日がかりの通院がなくなり、しかも継続的にデータで健康を管理してもらえる。この安心感は、経営判断にも好影響を与えていると感じます。」
+          </blockquote>
+          <p class="voice__theme">時間価値の最適化</p>
+        </div>
+        <div class="voice__card">
+          <div class="voice__card-profile">
+            <div class="voice__avatar voice__avatar--female">
+              <span>M.K</span>
+            </div>
+            <div class="voice__meta">
+              <p class="voice__name">40代女性</p>
+              <p class="voice__role">専門職</p>
+            </div>
+          </div>
+          <blockquote class="voice__quote">
+            「美容と健康を別々のクリニックで管理していた非効率さが解消されました。内科と皮膚科の両方の専門性に基づいた、一貫したアドバイスが心強いです。」
+          </blockquote>
+          <p class="voice__theme">美容と未病の両立</p>
+        </div>
+        <div class="voice__card">
+          <div class="voice__card-profile">
+            <div class="voice__avatar">
+              <span>H.N</span>
+            </div>
+            <div class="voice__meta">
+              <p class="voice__name">60代男性</p>
+              <p class="voice__role">士業</p>
+            </div>
+          </div>
+          <blockquote class="voice__quote">
+            「定期的にデータが蓄積され、四半期ごとにプランを見直してもらえる。年齢を重ねるほど、この"伴走型"の医療に価値を感じています。」
+          </blockquote>
+          <p class="voice__theme">継続的な健康モニタリング</p>
+        </div>
+      </div>
+      <div class="voice__doctor fade-in">
+        <div class="voice__doctor-inner">
+          <div class="voice__doctor-avatar">
+            <span>Dr.</span>
+          </div>
+          <div class="voice__doctor-content">
+            <p class="voice__doctor-name">医師コメント</p>
+            <blockquote class="voice__doctor-quote">
+              「予防医療は、発症してからの治療とは根本的にアプローチが異なります。継続的にデータを蓄積し、AIの支援を受けながら、お一人おひとりに最適な予防プランを提供する。これが、私たちが目指す医療のかたちです。」
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 9. FAQ ========== -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">FAQ</p>
+        <h2 class="section-title">よくある質問。</h2>
+      </div>
+      <div class="faq__list fade-in">
+        <div class="faq__item" id="faqItem1">
+          <button class="faq__question" aria-expanded="false">
+            <span>保険診療との関係は？</span>
+            <svg class="faq__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>本プログラムは自由診療（保険外診療）です。保険診療とは別に、予防医療・美容医療に特化したサービスをご提供いたします。通常の保険診療が必要な場合は、従来通り保険適用でのご受診も可能です。</p>
+          </div>
+        </div>
+        <div class="faq__item" id="faqItem2">
+          <button class="faq__question" aria-expanded="false">
+            <span>データはどのように扱われ、どこに保管されますか？</span>
+            <svg class="faq__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>お預かりする健康データは、医療情報システムの安全管理に関するガイドラインに準拠した国内サーバーで厳重に管理いたします。要配慮個人情報として適切に取り扱い、ご本人の同意なく第三者に提供することはありません。詳細はプライバシーポリシーをご覧ください。</p>
+          </div>
+        </div>
+        <div class="faq__item" id="faqItem3">
+          <button class="faq__question" aria-expanded="false">
+            <span>解約・休会はできますか？</span>
+            <svg class="faq__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>はい、可能です。年間契約ですが、やむを得ない事情がある場合は途中解約・休会にも柔軟に対応いたします。詳細な条件は、カウンセリング時にご説明いたします。</p>
+          </div>
+        </div>
+        <div class="faq__item" id="faqItem4">
+          <button class="faq__question" aria-expanded="false">
+            <span>既往症がある場合も入会できますか？</span>
+            <svg class="faq__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>既往症の内容にもよりますが、多くの場合ご入会いただけます。初回カウンセリングで詳しくお伺いし、安全にご参加いただけるプランをご提案いたします。かかりつけ医との連携も可能です。</p>
+          </div>
+        </div>
+        <div class="faq__item" id="faqItem5">
+          <button class="faq__question" aria-expanded="false">
+            <span>提携先経由でないと申し込めませんか？</span>
+            <svg class="faq__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="faq__answer">
+            <p>いいえ、直接お申し込みいただけます。提携プライベートバンクや商工会議所を通じたご紹介も承っておりますが、このWebサイトから直接カウンセリングをご予約いただくことも可能です。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 10. FINAL CTA ========== -->
+  <section id="final-cta" class="final-cta">
+    <div class="container">
+      <div class="final-cta__inner fade-in">
+        <div class="final-cta__content">
+          <p class="section-label section-label--light">Free Consultation</p>
+          <h2 class="final-cta__title">まずは30分、<br>無料カウンセリングから。</h2>
+          <p class="final-cta__text">専属コンシェルジュが、あなたの健康課題とライフスタイルを丁寧にお伺いし、最適なプランをご提案いたします。オンラインでの実施も可能です。</p>
+        </div>
+        <div class="final-cta__form-wrapper">
+          <form class="final-cta__form" id="consultationForm" novalidate>
+            <div class="form-group">
+              <label for="formName" class="form-label">お名前 <span class="form-required">*</span></label>
+              <input type="text" id="formName" name="name" class="form-input" placeholder="山田 太郎" required>
+            </div>
+            <div class="form-group">
+              <label for="formEmail" class="form-label">メールアドレス <span class="form-required">*</span></label>
+              <input type="email" id="formEmail" name="email" class="form-input" placeholder="example@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="formPhone" class="form-label">電話番号 <span class="form-required">*</span></label>
+              <input type="tel" id="formPhone" name="phone" class="form-input" placeholder="090-1234-5678" required>
+            </div>
+            <div class="form-group">
+              <label for="formDate" class="form-label">ご希望の日時（第1希望）</label>
+              <input type="text" id="formDate" name="preferred_date" class="form-input" placeholder="2025年1月15日 14:00頃">
+            </div>
+            <div class="form-group">
+              <label for="formMessage" class="form-label">ご相談内容</label>
+              <textarea id="formMessage" name="message" class="form-input form-textarea" rows="3" placeholder="気になっていること、ご質問など"></textarea>
+            </div>
+            <div class="form-group form-group--privacy">
+              <label class="form-checkbox-label">
+                <input type="checkbox" id="formPrivacy" name="privacy" required>
+                <span class="form-checkbox-custom"></span>
+                <span><a href="#" class="form-link">個人情報の取り扱い</a>に同意する</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="formSubmit">無料カウンセリングを予約する</button>
+            <p class="form-ssl">
+              <svg viewBox="0 0 16 16" fill="currentColor" width="14" height="14">
+                <path d="M8 1a4 4 0 00-4 4v2H3a1 1 0 00-1 1v6a1 1 0 001 1h10a1 1 0 001-1V8a1 1 0 00-1-1h-1V5a4 4 0 00-4-4zm2 6H6V5a2 2 0 114 0v2z"/>
+              </svg>
+              SSL暗号化通信で保護されています
+            </p>
+          </form>
+          <div class="form-success" id="formSuccess" hidden>
+            <div class="form-success__inner">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="24" cy="24" r="20"/>
+                <path d="M14 24l7 7 13-13"/>
+              </svg>
+              <h3>ご予約を承りました</h3>
+              <p>担当コンシェルジュより、24時間以内にご連絡いたします。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 11. FOOTER ========== -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo">
+            <span class="nav__logo-mark">CH</span>
+            <span class="nav__logo-text">CONCIERGE<br>HEALTH</span>
+          </a>
+          <p class="footer__tagline">データ駆動型パーソナライズ予防医療プログラム</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__link-group">
+            <h4 class="footer__link-title">プログラム</h4>
+            <ul>
+              <li><a href="#solution">コアバリュー</a></li>
+              <li><a href="#how-it-works">体験フロー</a></li>
+              <li><a href="#program">プログラム詳細</a></li>
+              <li><a href="#pricing">メンバーシップ</a></li>
+            </ul>
+          </div>
+          <div class="footer__link-group">
+            <h4 class="footer__link-title">クリニック</h4>
+            <ul>
+              <li><a href="#">A院（内科）</a></li>
+              <li><a href="#">B院（皮膚科）</a></li>
+              <li><a href="#">C院（内科）</a></li>
+            </ul>
+          </div>
+          <div class="footer__link-group">
+            <h4 class="footer__link-title">法的情報</h4>
+            <ul>
+              <li><a href="#">プライバシーポリシー</a></li>
+              <li><a href="#">特定商取引法に基づく表記</a></li>
+              <li><a href="#">医療広告ガイドライン</a></li>
+              <li><a href="#">お問い合わせ</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__compliance">本サービスは自由診療（保険外診療）です。標準的な治療とは異なります。治療内容、費用、リスク・副作用については個別にご説明いたします。</p>
+        <p class="footer__copyright">&copy; 2025 CONCIERGE HEALTH. All rights reserved.</p>
+        <p class="footer__operator">運営：医療法人○○会（※正式名称は要差し替え）</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
